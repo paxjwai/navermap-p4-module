@@ -1,0 +1,6 @@
+{
+  "version": "28",
+  "url": "https://raw.githubusercontent.com/paxjwai/navermap-p4-module/main/cluster_module.dex",
+  "sha256": "d2d99ff01315544895bd9e66ef04620d63d3e23b0b3cabd3d200dbefc47e6109",
+  "entry": "com.autonavi.clusterguide.StandbyClusterView"
+}
