@@ -1,0 +1,7 @@
+{
+  "version": "1",
+  "url": "https://raw.githubusercontent.com/paxjwai/navermap-p4-module/main/poleweb/poleweb_module.dex",
+  "sha256": "d517fba7f404138164d0af41303762c2aaf4c7302d21b7174a218b5e49532bed",
+  "entry": "poleweb.PolePluginV1",
+  "note": "POLEWEB remote module r1"
+}
